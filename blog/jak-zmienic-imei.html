@@ -20,6 +20,7 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="Mudi Ghost">
   <meta property="article:published_time" content="2026-11-25T18:00:00+01:00">
+  <meta property="article:modified_time" content="2026-12-08T12:00:00+01:00">
   <meta property="article:tag" content="jak zmienić IMEI">
   <meta property="article:tag" content="zmiana IMEI">
   <meta property="article:tag" content="IMEI spoofing">
@@ -39,12 +40,12 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "@id": "https://mudighost.com/blog/jak-zmienic-imei#article",
-    "image": ["https://mudighost.com/blog/img/jak-zmienic-imei-og.jpg", "https://mudighost.com/blog/img/jak-zmienic-imei-budowa.webp"],
+    "image": ["https://mudighost.com/blog/img/jak-zmienic-imei-og.jpg", "https://mudighost.com/blog/img/jak-zmienic-imei-mudi-ghost.webp"],
     "headline": "Jak zmienić IMEI w telefonie? Co działa, a co nie",
     "description": "Jak zmienić IMEI? Sprawdzamy aplikacje, root, reset i nową kartę SIM. Większość sposobów nie działa. Skuteczny jest jeden: router Mudi Ghost.",
     "url": "https://mudighost.com/blog/jak-zmienic-imei",
     "datePublished": "2026-11-25",
-    "dateModified": "2026-11-25",
+    "dateModified": "2026-12-08",
     "inLanguage": "pl",
     "author": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/" },
     "publisher": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/", "logo": { "@type": "ImageObject", "url": "https://mudighost.com/logo-512.png", "width": 512, "height": 512 } },
@@ -177,6 +178,7 @@
 
     <div class="post-meta">
       <span>25 listopada 2026</span>
+      <span>Aktualizacja: 8 grudnia 2026</span>
       <span>Czas czytania: 7 min</span>
     </div>
 
@@ -212,23 +214,11 @@
 
       <p><strong>IMEI</strong> (International Mobile Equipment Identity) to 15-cyfrowy numer, który producent nadaje modemowi komórkowemu. Identyfikuje <strong>urządzenie</strong>, a nie abonenta. Telefon przekazuje go sieci przy rejestracji w stacjach bazowych, także wtedy, gdy z niego nie korzystasz. Telefon na dwie karty SIM ma dwa numery IMEI, po jednym na każde gniazdo.</p>
 
-      <p>Numer ma stałą budowę:</p>
-      <ul>
-        <li><strong>TAC</strong> (8 cyfr): kod producenta i modelu, np. konkretny model Samsunga czy iPhone'a.</li>
-        <li><strong>Numer seryjny</strong> (6 cyfr): unikalny numer tego egzemplarza.</li>
-        <li><strong>Cyfra kontrolna</strong> (1 cyfra): wyliczana algorytmem Luhna, pozwala wykryć błędnie wpisany numer.</li>
-      </ul>
-
-      <figure class="post-figure">
-        <img src="/blog/img/jak-zmienic-imei-budowa.webp" width="1280" height="720" alt="Budowa numeru IMEI: TAC, numer seryjny i cyfra kontrolna" loading="lazy" decoding="async">
-        <figcaption>Budowa numeru IMEI. Kadr z filmu Mudi Ghost</figcaption>
-      </figure>
-
       <div class="post-highlight">
         <p><strong>Jak sprawdzić IMEI:</strong> wpisz <strong>*#06#</strong> w aplikacji Telefon. Numer znajdziesz też w ustawieniach (zwykle „Informacje o telefonie”), na pudełku i na naklejce pod baterią w starszych modelach.</p>
       </div>
 
-      <p>Więcej o tym, jak IMEI służy do śledzenia, piszemy w artykule <a href="/blog/co-to-jest-imei-anonimowosc">Co to jest IMEI i jak wpływa na anonimowość</a>.</p>
+      <p>Z czego składa się numer, czym IMEI różni się od IMSI i co operator wie dzięki niemu o Tobie, wyjaśniamy w artykule <a href="/blog/co-to-jest-imei-anonimowosc">Co to jest IMEI</a>. Tutaj zajmujemy się jednym pytaniem: czy da się go zmienić.</p>
 
       <h2 id="dlaczego-trudno">Dlaczego <span class="accent">IMEI tak trudno zmienić</span></h2>
 
@@ -247,7 +237,13 @@
         <li><strong>Bez szans z IMSI-catcherem:</strong> fałszywa stacja bazowa pyta modem bezpośrednio i dostaje prawdziwy numer.</li>
       </ul>
 
-      <p>To tak zwany <strong>IMEI spoofing</strong>. Szczegółowo rozbieramy go w artykule <a href="/blog/imei-spoofing-czy-to-dziala">IMEI spoofing: czy to działa?</a> Krótko: nie działa.</p>
+      <h3>Czym jest IMEI spoofing</h3>
+
+      <p><strong>IMEI spoofing</strong> (od angielskiego spoofing, czyli podszywanie się) to podmiana numeru w warstwie systemu. Moduły dla frameworków Xposed i LSPosed, instalowanych zwykle przez Magisk, przechwytują funkcję Androida, która zwraca IMEI aplikacjom, i podsuwają im wybrany numer. Modem, który sam rejestruje się w sieci, o tej podmianie nic nie wie i dalej wysyła operatorowi oryginalny IMEI.</p>
+
+      <p>W efekcie aplikacje w telefonie widzą nowy numer, a operator, stacje bazowe i IMSI-catcher widzą stary. Przed śledzeniem przez sieć komórkową spoofing nie chroni wcale. Ukrywa numer co najwyżej przed aplikacjami, a od Androida 10 zwykłe aplikacje i tak nie mają dostępu do IMEI.</p>
+
+      <p>Ten sam numer zdradza zresztą każdą próbę podmiany wykonaną niedbale. Jeśli kod TAC nie pasuje do modelu, który rozpoznaje sieć, albo numer ma błędną cyfrę kontrolną, operator widzi urządzenie nietypowe, a nie anonimowe.</p>
 
       <div class="post-warn">
         ⚠️ <strong>Uwaga na „generatory IMEI”:</strong> strony, które generują poprawne numery IMEI, niczego w telefonie nie zmieniają. Tworzą tylko ciąg cyfr, który przejdzie test cyfry kontrolnej.
@@ -346,6 +342,9 @@
       <p class="faq-q">Czy da się zmienić IMEI w telefonie bez roota?</p>
       <p>Nie w sposób, który widziałaby sieć. Aplikacje bez roota mogą najwyżej pokazać inny numer na ekranie.</p>
 
+      <p class="faq-q">Czy IMEI spoofing działa?</p>
+      <p>Nie wobec sieci komórkowej. Zmienia numer widoczny dla aplikacji w telefonie, a modem dalej zgłasza operatorowi oryginalny IMEI.</p>
+
       <p class="faq-q">Ile razy można zmienić IMEI w Mudi Ghost?</p>
       <p>Tyle, ile potrzebujesz. Każdy ruch przełącznika w górę i w dół nadaje nowy, losowy numer.</p>
 
@@ -384,9 +383,9 @@
     <p class="section-label">Blog</p>
     <h2 class="section-title">Powiązane <span class="accent">Artykuły</span></h2>
     <div class="related-grid">
-      <a href="/blog/imei-spoofing-czy-to-dziala" class="related-card">
-        <div class="rc-date">25 marca 2026</div>
-        <h4>IMEI spoofing: czy to działa? Prawda o fałszywej ochronie</h4>
+      <a href="/blog/anonimowosc-w-sieci-od-vpn-po-zmiane-imei" class="related-card">
+        <div class="rc-date">24 kwietnia 2026</div>
+        <h4>Anonimowość w sieci: od VPN po zmianę IMEI</h4>
       </a>
       <a href="/blog/mudi-ghost-skuteczna-zmiana-imei" class="related-card">
         <div class="rc-date">31 marca 2026</div>
@@ -394,7 +393,7 @@
       </a>
       <a href="/blog/co-to-jest-imei-anonimowosc" class="related-card">
         <div class="rc-date">23 marca 2026</div>
-        <h4>Co to jest IMEI i jak wpływa na anonimowość w sieci komórkowej</h4>
+        <h4>Co to jest IMEI i co ten numer zdradza o Tobie</h4>
       </a>
       <a href="/blog/jak-policja-namierza-telefon" class="related-card">
         <div class="rc-date">16 kwietnia 2026</div>

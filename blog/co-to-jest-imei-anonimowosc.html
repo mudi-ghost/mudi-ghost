@@ -4,49 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Co to jest IMEI i jak wpływa na anonimowość | Mudi Ghost</title>
+  <title>Co to jest IMEI? Budowa numeru i co zdradza sieci | Mudi Ghost</title>
 
-  <meta name="description" content="IMEI to Twój cyfrowy odcisk palca w sieci komórkowej. Dowiedz się, jak służby śledzą urządzenia po IMEI i jak zmiana IMEI zapewnia anonimowość.">
+  <meta name="description" content="IMEI to 15-cyfrowy numer modemu w telefonie. Wyjaśniamy budowę numeru, jak go sprawdzić, czym różni się od IMSI i co dzięki niemu wie o Tobie operator.">
 
   <meta name="robots" content="index, follow">
   <meta name="author" content="Mudi Ghost">
   <link rel="canonical" href="https://mudighost.com/blog/co-to-jest-imei-anonimowosc">
   <meta name="fediverse:creator" content="@mudighost@mastodon.social">
 
-  <meta property="og:title" content="Co to jest IMEI i jak wpływa na anonimowość | Mudi Ghost">
-  <meta property="og:description" content="IMEI to Twój cyfrowy odcisk palca w sieci komórkowej. Dowiedz się, jak służby śledzą urządzenia po IMEI i jak zmiana IMEI zapewnia anonimowość.">
+  <meta property="og:title" content="Co to jest IMEI? Budowa numeru i co zdradza sieci | Mudi Ghost">
+  <meta property="og:description" content="Budowa numeru IMEI, jak go sprawdzić, różnica między IMEI a IMSI i to, co operator wie o Tobie dzięki temu numerowi.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://mudighost.com/blog/co-to-jest-imei-anonimowosc">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="Mudi Ghost">
   <meta property="article:published_time" content="2026-03-23T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-12-08T12:00:00+01:00">
   <meta property="article:tag" content="co to jest IMEI">
-  <meta property="article:tag" content="zmiana IMEI">
-  <meta property="article:tag" content="śledzenie po IMEI">
-  <meta property="article:tag" content="anonimowość w sieci">
+  <meta property="article:tag" content="numer IMEI">
+  <meta property="article:tag" content="IMEI a IMSI">
+  <meta property="article:tag" content="jak sprawdzić IMEI">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Co to jest IMEI i jak wpływa na anonimowość | Mudi Ghost">
-  <meta name="twitter:description" content="IMEI to Twój cyfrowy odcisk palca w sieci komórkowej. Dowiedz się, jak służby śledzą urządzenia po IMEI i jak zmiana IMEI zapewnia anonimowość.">
-  <meta property="og:image" content="https://mudighost.com/og-image.jpg">
+  <meta name="twitter:title" content="Co to jest IMEI? Budowa numeru i co zdradza sieci | Mudi Ghost">
+  <meta name="twitter:description" content="Budowa numeru IMEI, jak go sprawdzić, różnica między IMEI a IMSI i to, co operator wie o Tobie dzięki temu numerowi.">
+  <meta property="og:image" content="https://mudighost.com/blog/img/jak-zmienic-imei-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mudi Ghost: router VPN ze zmiennym IMEI">
-  <meta name="twitter:image" content="https://mudighost.com/og-image.jpg">
+  <meta property="og:image:alt" content="Budowa numeru IMEI: TAC, numer seryjny i cyfra kontrolna">
+  <meta name="twitter:image" content="https://mudighost.com/blog/img/jak-zmienic-imei-og.jpg">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "image": ["https://mudighost.com/og-image.jpg"],
-    "headline": "Co to jest IMEI i jak wpływa na anonimowość",
-    "description": "IMEI to Twój cyfrowy odcisk palca w sieci komórkowej. Dowiedz się, jak służby śledzą urządzenia po IMEI i jak zmiana IMEI zapewnia anonimowość.",
+    "@id": "https://mudighost.com/blog/co-to-jest-imei-anonimowosc#article",
+    "image": ["https://mudighost.com/blog/img/jak-zmienic-imei-og.jpg", "https://mudighost.com/blog/img/jak-zmienic-imei-budowa.webp"],
+    "headline": "Co to jest IMEI i co ten numer zdradza o Tobie",
+    "description": "IMEI to 15-cyfrowy numer modemu w telefonie. Wyjaśniamy budowę numeru, jak go sprawdzić, czym różni się od IMSI i co dzięki niemu wie o Tobie operator.",
     "url": "https://mudighost.com/blog/co-to-jest-imei-anonimowosc",
     "datePublished": "2026-03-23",
-    "dateModified": "2026-11-25",
-    "author": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/", "logo": { "@type": "ImageObject", "url": "https://mudighost.com/logo-512.png", "width": 512, "height": 512 } },
+    "dateModified": "2026-12-08",
+    "inLanguage": "pl",
+    "author": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/" },
     "publisher": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/", "logo": { "@type": "ImageObject", "url": "https://mudighost.com/logo-512.png", "width": 512, "height": 512 } },
-    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mudighost.com/blog/co-to-jest-imei-anonimowosc"}
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://mudighost.com/blog/co-to-jest-imei-anonimowosc" },
+    "about": [{ "@type": "Thing", "name": "IMEI", "sameAs": "https://pl.wikipedia.org/wiki/International_Mobile_Equipment_Identity" }, { "@type": "Thing", "name": "IMSI", "sameAs": "https://pl.wikipedia.org/wiki/International_Mobile_Subscriber_Identity" }],
+    "citation": ["https://www.3gpp.org/dynareport/23003.htm", "https://pl.wikipedia.org/wiki/International_Mobile_Equipment_Identity", "https://pl.wikipedia.org/wiki/International_Mobile_Subscriber_Identity"]
   }
   </script>
 
@@ -55,9 +60,9 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "Strona Główna", "item": "https://mudighost.com/"},
-      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mudighost.com/blog"},
-      {"@type": "ListItem", "position": 3, "name": "Co to jest IMEI vs anonimowość", "item": "https://mudighost.com/blog/co-to-jest-imei-anonimowosc"}
+      { "@type": "ListItem", "position": 1, "name": "Strona Główna", "item": "https://mudighost.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mudighost.com/blog" },
+      { "@type": "ListItem", "position": 3, "name": "Co to jest IMEI", "item": "https://mudighost.com/blog/co-to-jest-imei-anonimowosc" }
     ]
   }
   </script>
@@ -96,45 +101,54 @@
     .post-body strong { color: var(--white); }
     .post-body a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; transition: opacity 0.2s; }
     .post-body a:hover { opacity: 0.75; }
-    
-    /* FIXED LIST STYLING - like main site */
     .post-body ul { list-style: none; padding: 0; margin: 0 0 24px 0; display: flex; flex-direction: column; gap: 20px; }
     .post-body ul li { position: relative; padding-left: 28px; font-size: 15px; line-height: 1.7; color: var(--text); }
     .post-body ul li::before { content: '›'; position: absolute; left: 0; top: 2px; color: var(--cyan); font-family: var(--font-mono); font-size: 18px; font-weight: 700; }
     .post-body ul li strong { color: var(--cyan); font-size: 16px; }
-    
-    /* Highlight box */
     .post-highlight { background: var(--dark3); border: 1px solid var(--cyan); padding: 18px 22px; margin: 24px 0; box-shadow: inset 0 0 20px rgba(0,242,255,0.03); }
     .post-highlight p { margin-bottom: 0; }
-    .post-warn { background: rgba(255,160,0,0.04); border-left: 3px solid #ffa000; padding: 14px 18px; margin: 24px 0; font-size: 15px; line-height: 1.65; color: var(--text); }
-    
-    /* CTA */
     .post-cta { background: var(--dark2); border: 2px solid var(--cyan); padding: 28px 32px; margin: 48px 0 36px; text-align: center; position: relative; overflow: hidden; }
     .post-cta::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--cyan); box-shadow: 0 0 16px var(--cyan-glow); }
     .post-cta h3 { font-family: var(--font-head); font-size: 22px; color: var(--white); margin-bottom: 10px; }
     .post-cta p { font-size: 15px; color: var(--muted); margin-bottom: 20px; line-height: 1.6; }
     .post-cta .btn { display: inline-block; font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--dark); background: var(--cyan); padding: 14px 28px; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; border: none; cursor: pointer; transition: all 0.2s; }
     .post-cta .btn:hover { background: var(--white); box-shadow: 0 0 20px rgba(0,242,255,0.4); }
-    
-    /* Tags */
     .post-tags { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 24px; border-top: 1px solid var(--border); }
     .tag { font-family: var(--font-mono); font-size: 11px; padding: 4px 12px; border: 1px solid var(--border); color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .related-section { background: var(--dark2); padding: 50px 0; position: relative; z-index: 1; }
+    .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 24px; }
+    .related-card { background: var(--dark3); border: 1px solid var(--border); border-top: 2px solid var(--cyan); padding: 20px; text-decoration: none; display: block; transition: transform 0.2s, box-shadow 0.2s; }
+    .related-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,242,255,0.07); }
+    .related-card .rc-date { font-family: var(--font-mono); font-size: 10px; color: var(--muted); margin-bottom: 8px; }
+    .related-card .rc-date::before { content: '// '; color: var(--cyan); }
+    .related-card h4 { font-family: var(--font-head); font-size: 16px; color: var(--white); line-height: 1.3; }
+    @media (max-width: 768px) { .post-wrap { padding: 32px 24px 60px; } .post-wrap h1 { font-size: 26px; letter-spacing: 1px; } .breadcrumb { padding: 16px 24px 0; } .post-intro { font-size: 16px; padding: 16px 18px; } .post-body h2 { font-size: 20px; } .related-grid { grid-template-columns: 1fr; } }
 
-    @media (max-width: 768px) {
-      .post-wrap { padding: 32px 24px 60px; }
-      .post-wrap h1 { font-size: 26px; letter-spacing: 1px; }
-      .breadcrumb { padding: 16px 24px 0; }
-      .post-intro { font-size: 16px; padding: 16px 18px; }
-      .post-body h2 { font-size: 20px; }
-    }
+    /* krótka odpowiedź, obraz z filmu, tabela IMEI a IMSI, pytania, źródła */
+    .post-answer { background: var(--dark3); border: 1px solid var(--cyan); border-left: 4px solid var(--cyan); padding: 18px 22px; margin: 0 0 36px; }
+    .post-answer .label { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+    .post-answer p { font-size: 16px; line-height: 1.75; margin: 0; color: var(--text); }
+    .post-figure { margin: 26px 0 30px; }
+    .post-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); }
+    .post-figure figcaption { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 8px; letter-spacing: 0.5px; }
+    .post-figure figcaption::before { content: '// '; color: var(--cyan); }
+    .compare-wrap { overflow-x: auto; margin: 24px 0 28px; -webkit-overflow-scrolling: touch; }
+    .compare { width: 100%; border-collapse: collapse; font-size: 14px; }
+    @media (max-width: 480px) { .compare { font-size: 13px; } .compare th, .compare td { padding: 9px 7px; } }
+    .compare th { text-align: left; padding: 10px 12px; color: var(--cyan); font-family: var(--font-mono); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1px solid var(--cyan); }
+    .compare td { padding: 11px 12px; border-bottom: 1px solid var(--border); color: var(--text); line-height: 1.5; vertical-align: top; }
+    .compare td:first-child { color: var(--white); }
+    .faq-q { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--white); margin: 22px 0 6px; }
+    .post-sources { font-size: 14px !important; color: var(--muted) !important; line-height: 1.7 !important; }
   </style>
 </head>
 <body>
-
 <header class="site-header">
   <a href="/" class="logo">MUDI <span class="accent">GHOST</span></a>
-  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <nav class="site-nav" id="siteNav">
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" role="navigation" aria-label="Główna nawigacja">
     <a href="/">Strona Główna</a>
     <a href="/#funkcje">Funkcje</a>
     <a href="/o-nas">O Nas</a>
@@ -144,120 +158,176 @@
   </nav>
 </header>
 
-<nav class="breadcrumb">
-  <a href="/">Strona Główna</a><span>›</span><a href="/blog">Blog</a><span>›</span><span style="color:var(--text)">Co to jest IMEI vs anonimowość</span>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Strona Główna</a>
+  <span>›</span>
+  <a href="/blog">Blog</a>
+  <span>›</span>
+  <span style="color:var(--text)">Co to jest IMEI</span>
 </nav>
 
 <div class="post-wrap">
   <article itemscope itemtype="https://schema.org/Article">
+
     <p class="section-label">Blog · Prywatność w sieci</p>
 
-    <h1><span class="accent">Co to jest IMEI</span> i jak wpływa na anonimowość w sieci komórkowej</h1>
+    <h1><span class="accent">Co to jest IMEI</span> i co ten numer zdradza o Tobie</h1>
 
     <div class="post-meta">
       <span>23 marca 2026</span>
-      <span>Czas czytania: 6 min</span>
+      <span>Aktualizacja: 8 grudnia 2026</span>
+      <span>Czas czytania: 7 min</span>
     </div>
 
     <div class="post-intro">
-      <strong>Co to jest IMEI</strong> i dlaczego każdy, kto myśli o prawdziwej prywatności w sieci komórkowej, musi to zrozumieć? <strong>IMEI</strong> to unikalny 15-cyfrowy numer identyfikacyjny Twojego urządzenia, <strong>cyfrowy odcisk palca</strong>, którym służby i operatorzy śledzą Cię na każdym kroku. Ten artykuł wyjaśnia, jak działa <strong>śledzenie po IMEI</strong> i dlaczego <strong>zmiana IMEI</strong> to podstawowa operacja OPSEC dla każdego, kto chce zachować anonimowość.
+      Numer IMEI ma każdy telefon, tablet z modemem i router komórkowy. Większość osób widzi go tylko na pudełku. Tymczasem to właśnie on pozwala operatorowi rozpoznać Twoje urządzenie przy każdej rejestracji w sieci, także po wymianie karty SIM. Poniżej: z czego składa się ten numer, jak go sprawdzić, czym różni się od IMSI i co z niego wynika dla Twojej prywatności.
     </div>
 
-    <nav class="post-toc">
-      <h4>Spis Treści</h4>
+    <div class="post-answer">
+      <p class="label">// Krótka odpowiedź</p>
+      <p><strong>IMEI</strong> (International Mobile Equipment Identity) to 15-cyfrowy numer seryjny modemu komórkowego. Identyfikuje <strong>urządzenie</strong>, a nie abonenta: kartę SIM opisuje inny numer, IMSI. Telefon przekazuje ten numer sieci przy rejestracji, a operator zapisuje go razem z danymi o połączeniach i lokalizacji. Swój numer sprawdzisz, wpisując <strong>*#06#</strong> w aplikacji Telefon.</p>
+    </div>
+
+    <nav class="post-toc" aria-label="Spis treści">
+      <h4>Spis treści</h4>
       <ol>
-        <li><a href="#co-to-jest-imei">Czym jest IMEI: cyfrowy odcisk palca</a></li>
-        <li><a href="#jak-sluzby-wykorzystuja-imei">Jak służby śledzą po IMEI</a></li>
-        <li><a href="#baza-imei-polska">Baza IMEI w Polsce: UKE i służby</a></li>
-        <li><a href="#jak-zmienic-imei">Jak zmiana IMEI zapewnia anonimowość</a></li>
-        <li><a href="#podsumowanie">Podsumowanie</a></li>
+        <li><a href="#co-to-jest-imei">Co to jest IMEI</a></li>
+        <li><a href="#budowa">Budowa numeru IMEI</a></li>
+        <li><a href="#jak-sprawdzic">Jak sprawdzić IMEI</a></li>
+        <li><a href="#imei-a-imsi">IMEI a IMSI: czym się różnią</a></li>
+        <li><a href="#kiedy-wysyla">Kiedy telefon wysyła IMEI do sieci</a></li>
+        <li><a href="#co-zdradza">Co IMEI zdradza o Tobie</a></li>
+        <li><a href="#zmiana">Czy można zmienić IMEI</a></li>
+        <li><a href="#faq">Najczęstsze pytania</a></li>
       </ol>
     </nav>
 
     <div class="post-body">
 
-      <h2 id="co-to-jest-imei">Czym jest IMEI: <span class="accent">cyfrowy odcisk palca</span> Twojego urządzenia</h2>
+      <h2 id="co-to-jest-imei">Co to jest <span class="accent">IMEI</span></h2>
 
-      <p><strong>IMEI</strong> (International Mobile Equipment Identity) to 15-cyfrowy numer identyfikacyjny przypisywany każdemu urządzeniu wyposażonemu w modem GSM/LTE. W przeciwieństwie do adresu IP, który możesz zmienić używając VPN, IMEI jest zakodowany w sprzęcie, jest to Twój <strong>cyfrowy odcisk palca</strong>, który pozostaje z urządzeniem na zawsze.</p>
+      <p><strong>IMEI</strong> (International Mobile Equipment Identity, czyli międzynarodowy identyfikator urządzenia mobilnego) to numer zapisany w <strong>modemie komórkowym</strong>, osobnym układzie, który odpowiada za łączność z siecią. Format numeru opisuje specyfikacja 3GPP TS 23.003, a pule numerów dla producentów przydziela się według zasad GSMA, organizacji zrzeszającej operatorów. Każdy egzemplarz dostaje własny numer, więc IMEI działa jak numer seryjny, który widzi sieć komórkowa.</p>
 
-      <p>Kiedy łączysz się z siecią komórkową, Twój modem wysyła IMEI do operatora. Ten numer trafia do centralnej bazy danych, gdzie jest powiązany z Twoją kartą SIM (IMSI), danymi osobowymi z umowy oraz lokalizacją. W ten sposób powstaje kompletny profil: <strong>kto</strong> (dane osobowe), <strong>czym</strong> (urządzenie po IMEI), <strong>gdzie</strong> (lokalizacja BTS) i <strong>kiedy</strong> (timestamp każdego połączenia).</p>
+      <p>Własny numer ma nie tylko telefon. Mają go też tablety z kartą SIM, modemy USB, zegarki z LTE i routery komórkowe. Telefon na dwie karty SIM ma dwa numery IMEI, po jednym na każde gniazdo. Telefony z gniazdem na kartę i z eSIM również mają zwykle dwa numery.</p>
+
+      <h2 id="budowa">Budowa <span class="accent">numeru IMEI</span></h2>
+
+      <p>Numer składa się z trzech części o stałej długości:</p>
+      <ul>
+        <li><strong>TAC (8 cyfr):</strong> Type Allocation Code, czyli kod przydziału typu. Dwie pierwsze cyfry oznaczają organizację, która przydzieliła kod, a całość wskazuje producenta i model. Z samego numeru da się więc odczytać, że chodzi na przykład o konkretny model Samsunga.</li>
+        <li><strong>SNR (6 cyfr):</strong> Serial Number, numer seryjny egzemplarza w obrębie danego modelu.</li>
+        <li><strong>CD (1 cyfra):</strong> Check Digit, cyfra kontrolna liczona algorytmem Luhna. Wykrywa pomyłki przy przepisywaniu numeru. Telefon nie wysyła jej do sieci.</li>
+      </ul>
+
+      <figure class="post-figure">
+        <img src="/blog/img/jak-zmienic-imei-budowa.webp" width="1280" height="720" alt="Budowa numeru IMEI: TAC, numer seryjny i cyfra kontrolna" loading="lazy" decoding="async">
+        <figcaption>Budowa numeru IMEI. Kadr z filmu Mudi Ghost</figcaption>
+      </figure>
+
+      <p>Obok IMEI istnieje <strong>IMEISV</strong> (IMEI Software Version): numer 16-cyfrowy, w którym cyfrę kontrolną zastępują dwie cyfry wersji oprogramowania modemu. W sieciach 4G i 5G operator pobiera zwykle właśnie IMEISV, więc wie nie tylko, jaki to aparat, ale też jakie ma oprogramowanie.</p>
+
+      <h2 id="jak-sprawdzic">Jak <span class="accent">sprawdzić IMEI</span></h2>
+
+      <ul>
+        <li><strong>Kod *#06#:</strong> wpisz go w aplikacji Telefon tak, jakbyś wybierał numer. Działa na Androidzie i iPhonie, także bez karty SIM i bez internetu.</li>
+        <li><strong>Android:</strong> Ustawienia, a potem „Informacje o telefonie”. Nazwy menu różnią się nieco między producentami.</li>
+        <li><strong>iPhone:</strong> Ustawienia, Ogólne, To urządzenie.</li>
+        <li><strong>Bez telefonu:</strong> naklejka na pudełku, dowód zakupu, lista urządzeń na koncie Apple albo w usłudze Google Znajdź moje urządzenie.</li>
+        <li><strong>Router komórkowy:</strong> panel administracyjny albo naklejka na obudowie.</li>
+      </ul>
+
+      <h2 id="imei-a-imsi">IMEI a IMSI: <span class="accent">czym się różnią</span></h2>
+
+      <p><strong>IMSI</strong> (International Mobile Subscriber Identity, międzynarodowy identyfikator abonenta) to numer zapisany na karcie SIM albo w profilu eSIM. Zaczyna się od kodu kraju MCC, w Polsce 260, i kodu sieci MNC: 01 to Plus, 02 T-Mobile, 03 Orange, a 06 Play. Resztę stanowi numer abonenta w danej sieci.</p>
+
+      <div class="compare-wrap">
+        <table class="compare">
+          <thead>
+            <tr><th></th><th>IMEI</th><th>IMSI</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Co identyfikuje</td><td>urządzenie (modem)</td><td>abonenta (kartę SIM)</td></tr>
+            <tr><td>Gdzie jest zapisany</td><td>w pamięci modemu</td><td>na karcie SIM lub w eSIM</td></tr>
+            <tr><td>Kto go nadaje</td><td>producent urządzenia</td><td>operator</td></tr>
+            <tr><td>Budowa</td><td>TAC + numer seryjny + cyfra kontrolna</td><td>MCC + MNC + numer abonenta</td></tr>
+            <tr><td>Co go zmienia</td><td>tylko inne urządzenie</td><td>nowa karta SIM lub eSIM</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Operator widzi zawsze <strong>parę</strong>: IMEI i IMSI. Kiedy włożysz nową kartę do starego telefonu, IMEI zdradza, że to ten sam aparat. Kiedy przełożysz starą kartę do nowego telefonu, IMSI zdradza, że to ten sam abonent. Żeby zerwać ciągłość, trzeba zmienić oba numery naraz.</p>
+
+      <p>Na co dzień sieć posługuje się tymczasowym numerem <strong>TMSI</strong> (Temporary Mobile Subscriber Identity), żeby nie wysyłać IMSI drogą radiową. <strong>IMSI-catcher</strong>, czyli fałszywa stacja bazowa, potrafi jednak zażądać od telefonu prawdziwych identyfikatorów, często po przełączeniu go do starszej sieci 2G.</p>
+
+      <h2 id="kiedy-wysyla">Kiedy telefon <span class="accent">wysyła IMEI do sieci</span></h2>
+
+      <p>Telefon nie musi dzwonić ani korzystać z internetu, żeby sieć poznała jego IMEI. Wystarczy, że jest włączony i ma zasięg.</p>
+      <ul>
+        <li><strong>Przy rejestracji w sieci:</strong> po włączeniu telefonu albo wyłączeniu trybu samolotowego.</li>
+        <li><strong>Na żądanie sieci:</strong> w 4G i 5G sieć pobiera IMEI po włączeniu szyfrowania połączenia radiowego, a w 2G może o niego zapytać w dowolnej chwili.</li>
+        <li><strong>W tle:</strong> telefon regularnie melduje się w stacjach bazowych (BTS). Operator przypisuje te meldunki do pary IMEI i IMSI, więc wie, w zasięgu której stacji było urządzenie i kiedy.</li>
+      </ul>
+
+      <p>Przy rejestracji operator może też sprawdzić numer w rejestrze urządzeń <strong>EIR</strong> (Equipment Identity Register). Tak blokuje się telefony zgłoszone jako skradzione, a listy takich numerów operatorzy wymieniają między sobą przez bazę GSMA.</p>
+
+      <h2 id="co-zdradza">Co IMEI <span class="accent">zdradza o Tobie</span></h2>
+
+      <ul>
+        <li><strong>Model urządzenia:</strong> kod TAC wskazuje producenta i model, a IMEISV także wersję oprogramowania modemu.</li>
+        <li><strong>Historię kart SIM:</strong> wszystkie karty, które trafiły do tego aparatu, łączy jeden numer. Nowa karta kupiona „na czysto” od razu zostaje powiązana z dotychczasową.</li>
+        <li><strong>Położenie w czasie:</strong> każdy meldunek w sieci to identyfikator stacji bazowej i godzina. Z takich punktów powstaje mapa Twoich przemieszczeń: gdzie śpisz, gdzie pracujesz, z kim się spotykasz.</li>
+        <li><strong>Historię wstecz:</strong> operatorzy w Polsce przechowują dane o połączeniach i lokalizacji przez 12 miesięcy, a identyfikatory urządzenia i karty są ich częścią. Służby mogą sięgnąć do nich po fakcie.</li>
+      </ul>
 
       <div class="post-highlight">
-        <p><strong>Kluczowy fakt:</strong> IMEI jest wysyłany przy każdym połączeniu do sieci, niezależnie od tego, czy używasz VPN, czy nie. VPN szyfruje dane, ale nie maskuje IMEI. To dlatego służby mogą śledzić urządzenia nawet przy aktywnym tunelu VPN.</p>
+        <p><strong>VPN tego nie zmienia.</strong> Tunel VPN szyfruje ruch internetowy, ale IMEI i IMSI sieć komórkowa odczytuje wcześniej, na etapie rejestracji, zanim jakikolwiek tunel powstanie.</p>
       </div>
 
-      <p>Więcej o tym jak działa <a href="/o-nas"><strong>Mudi Ghost</strong></a> i dlaczego <a href="/cennik"><strong>router VPN ze zmiennym IMEI</strong></a> rozwiązuje ten problem sprzętowo, dając Ci nową tożsamość jednym ruchem przełącznika.</p>
+      <p>Jak służby łączą te dane z lokalizacją, triangulacją i IMSI-catcherami, opisujemy w artykule <a href="/blog/jak-policja-namierza-telefon">Jak policja namierza telefon</a>.</p>
 
-      <h2 id="jak-sluzby-wykorzystuja-imei">Jak służby wykorzystują IMEI do <span class="accent">śledzenia po IMEI</span></h2>
+      <h2 id="zmiana">Czy można <span class="accent">zmienić IMEI</span></h2>
 
-      <p>Służby specjalne i organy ścigania w praktycznie każdym kraju mają dostęp do baz danych zawierających IMEI wszystkich urządzeń w sieci. Proces <strong>śledzenia po IMEI</strong> działa na kilku poziomach:</p>
+      <p>W telefonie praktycznie nie. IMEI siedzi w chronionej pamięci modemu, a aplikacje typu „IMEI changer” zmieniają tylko numer pokazywany na ekranie. Reset do ustawień fabrycznych i nowa karta SIM też go nie ruszają. Wszystkie popularne sposoby sprawdzamy po kolei w artykule <a href="/blog/jak-zmienic-imei">Jak zmienić IMEI</a>.</p>
 
+      <p>Inaczej działa <strong>Mudi Ghost</strong>. Telefon pracuje w trybie samolotowym i łączy się z internetem przez Wi-Fi routera, więc sieć komórkowa widzi tylko modem routera. Jego IMEI zmieniasz przełącznikiem na boku obudowy:</p>
       <ul>
-        <li><strong>IMSI Catcher (StingRay)</strong>: pseudostacje bazowe, które wymuszają na urządzeniu wysłanie IMEI, nawet gdy telefon jest w trybie uśpienia. Służby stawiają te urządzenia w pobliżu monitorowanych osób.</li>
-        <li><strong>Bazy operatorów</strong>: Policja i ABW mają bezpośredni dostęp do baz Orange, Play, T-Mobile i Plus. Zarejestrowanie IMEI = natychmiastowe powiązanie z danymi osobowymi właściciela.</li>
-        <li><strong>Współpraca międzynarodowa</strong>: Interpol i Europol wymieniają się danymi IMEI między krajami. Twój IMEI widoczny za granicą = powiązanie z Twoim profilem w innym państwie.</li>
-        <li><strong>Analiza historyczna</strong>: służby analizują wzorce ruchu. Jeśli urządzenie z IMEI X pojawia się w określonych lokalizacjach o określonych porach, powstaje profil przemieszczenia, bez konieczności podsłuchu.</li>
+        <li><strong>Przełącznik w górę:</strong> router rozpoczyna procedurę.</li>
+        <li><strong>Wymiana karty SIM, gdy poprosi o nią wyświetlacz:</strong> zalecana, ale niewymagana.</li>
+        <li><strong>Przełącznik w dół:</strong> router dostaje nowy, losowy IMEI, bez związku z poprzednim.</li>
       </ul>
 
-      <p>Problem polega na tym, że <strong>zmiana IMEI</strong> tradycyjnymi metodami jest niemożliwa dla zwykłego użytkownika, wymaga dostępu do pamięci modem lub specjalistycznego oprogramowania. Większość smartfonów ma IMEI wypalony na stałe w układzie.</p>
+      <p>Nowy numer pojawia się tylko wtedy, gdy przesuniesz przełącznik. Samo wyłączenie i włączenie routera go nie zmienia. Szczegóły opisują <a href="/blog/mudi-ghost-skuteczna-zmiana-imei">Skuteczna zmiana IMEI w Mudi Ghost</a> i <a href="/konfiguracja-router-vpn-zmiana-imei">instrukcja obsługi</a>.</p>
 
-      <div class="post-warn">
-        ⚠️ <strong>Ostrzeżenie:</strong> Używanie zwykłego VPN bez zmiany IMEI daje fałszywe poczucie bezpieczeństwa. Służby znają Twój sprzęt po IMEI i mogą śledzić lokalizację niezależnie od tego, jakiego VPN-u używasz.
-      </div>
+      <h2 id="faq">Najczęstsze <span class="accent">pytania</span></h2>
 
-      <h2 id="baza-imei-polska">Baza IMEI w Polsce: <span class="accent">UKE i służby</span></h2>
+      <p class="faq-q">Czy IMEI jest przypisany do karty SIM?</p>
+      <p>Nie. IMEI należy do urządzenia. Karta SIM ma własny identyfikator, IMSI.</p>
 
-      <p>W Polsce rynek telekomunikacyjny nadzoruje Urząd Komunikacji Elektronicznej (UKE). Operatorzy (Orange, Play, T-Mobile, Plus) prowadzą wewnętrzne bazy danych urządzeń i na żądanie służb, na podstawie Prawa telekomunikacyjnego, są zobowiązani udostępniać dane powiązane z IMEI. Dane te są następnie udostępniane:</p>
+      <p class="faq-q">Czy po resecie do ustawień fabrycznych IMEI się zmienia?</p>
+      <p>Nie. Reset czyści system, a IMEI jest zapisany w modemie.</p>
 
-      <ul>
-        <li><strong>Policji i ABW</strong>: na podstawie prawa telekomunikacyjnego służby mogą żądać danych powiązanych z IMEI.</li>
-        <li><strong>Prokuraturze</strong>: w toku postępowań karnych IMEI służy jako dowód powiązania urządzenia z podejrzanym.</li>
-        <li><strong>Urzędom skarbowym</strong>: przy kontrolach celnych i podatkowych.</li>
-      </ul>
+      <p class="faq-q">Czy ktoś może mnie namierzyć, znając tylko mój IMEI?</p>
+      <p>Przypadkowa osoba nie, bo sam numer nie zawiera lokalizacji. Operator i służby, które mają dostęp do jego danych, tak: dla nich IMEI łączy urządzenie z kartami SIM i historią meldunków w stacjach bazowych.</p>
 
-      <p>Kiedy kupujesz telefon lub router w Polsce, Twój IMEI jest powiązany z danymi zakupu (poprzez fakturę lub umowę). Na żądanie służb, na podstawie art. 180 Prawa telekomunikacyjnego, operatorzy są zobowiązani udostępnić dane powiązane z tym IMEI. To oznacza, że od pierwszego połączenia w polskiej sieci, Twój <strong>cyfrowy odcisk palca jest w systemie</strong>. Zmiana karty SIM (IMSI) bez zmiany IMEI to niepełna ochrona, służby nadal widzą to samo urządzenie.</p>
+      <p class="faq-q">Czy dwa telefony mogą mieć ten sam IMEI?</p>
+      <p>Nie powinny, bo każdy egzemplarz dostaje własny numer. Powtórzenia zdarzają się w podróbkach i urządzeniach z podmienionym numerem, a operator może je zablokować.</p>
 
-      <p>Dopiero <strong>zmiana IMEI</strong> w połączeniu z nową kartą SIM tworzy kompletną barierę operacyjną. Urządzenie pojawia się w sieci jako nowe, nierozpoznane, zerwanie ciągłości identyfikacji.</p>
-
-      <h2 id="jak-zmienic-imei">Jak zmiana IMEI zapewnia <span class="accent">anonimowość</span> w praktyce</h2>
-
-      <p><strong>Zmiana IMEI</strong> to jedyna skuteczna metoda na zerwanie powiązania między Tobą a urządzeniem. W praktyce wygląda to tak:</p>
-
-      <ul>
-        <li><strong>Nowy sprzęt z możliwością zmiany IMEI</strong>: <strong>router Mudi Ghost</strong> ma fizyczny przełącznik, który generuje losowy IMEI przy każdym użyciu.</li>
-        <li><strong>Nowa karta SIM (prepaid)</strong>: kupiona anonimowo, bez rejestracji na Twoje dane.</li>
-        <li><strong>Zmiana lokalizacji</strong>: uruchomienie w nowym miejscu tworzy dodatkową warstwę ochrony.</li>
-      </ul>
-
-      <p>Co ważne, zmiana IMEI musi być połączona z wymianą karty SIM. Zmiana samego IMEI bez nowej karty SIM pozostawia lukę, operator może powiązać stare IMSI z nowym IMEI. Dopiero obie operacje razem dają pełną ochronę.</p>
-
-      <div class="post-highlight">
-        <p><strong>Rozwiązanie sprzętowe:</strong> <strong>Mudi Ghost</strong> to router z funkcją zmiany IMEI jednym ruchem przełącznika. Każdy ruch przełącznika = nowy, losowy IMEI, wtedy kiedy go potrzebujesz. Porównanie wszystkich sposobów zmiany IMEI znajdziesz w artykule <a href="/blog/jak-zmienic-imei">Jak zmienić IMEI</a>. Dla służb i algorytmów to urządzenie widziane po raz pierwszy: bez żadnej historii, bez powiązania z poprzednią aktywnością.</p>
-      </div>
-
-      <p>To podejście "operacyjne": traktowanie anonimowości jako procesu, nie produktu. Każde wyłączenie i włączenie routera = nowa tożsamość. Nie potrzebujesz specjalistycznego oprogramowania ani umiejętności hakowania. Po prostu wciskasz przełącznik.</p>
-
-      <h2 id="podsumowanie">Podsumowanie: <span class="accent">Co to jest IMEI</span> i jak chronić swoją anonimowość</h2>
-
-      <p><strong>Co to jest IMEI</strong>? To Twój <strong>cyfrowy odcisk palca</strong> w sieci komórkowej: 15-cyfrowy numer, który identyfikuje urządzenie niezależnie od tego, jakiego VPN-u używasz. Służby wykorzystują <strong>śledzenie po IMEI</strong> do budowania profilu lokalizacji i powiązania urządzenia z osobą.</p>
-
-      <p>Podstawowa zasada OPSEC: jeśli chcesz zachować anonimowość w sieci komórkowej, musisz mieć możliwość zmiany IMEI. Samo używanie VPN to za mało, ukrywa IP, ale nie maskuje sprzętu. <strong>Zmiana IMEI</strong> w połączeniu z nową kartą SIM tworzy kompletną barierę operacyjną. <a href="/"><strong>Bezpieczeństwo cyfrowe</strong></a> to podstawa.</p>
-
-      <p><strong>Mudi Ghost</strong> upraszcza ten proces: fizyczny przełącznik nadaje nowy IMEI jednym ruchem, wtedy kiedy go potrzebujesz. Dla dziennikarzy, aktywistów i profesjonalistów wysokiego ryzyka to jedyne rozwiązanie, które daje realną ochronę.</p>
+      <p class="faq-q">Czy eSIM ma IMEI?</p>
+      <p>IMEI ma modem, a nie karta. W telefonach z gniazdem na kartę i z eSIM modem obsługuje dwie linie i ma zwykle dwa numery IMEI. Sama eSIM, tak jak zwykła karta, ma swój IMSI.</p>
 
       <div class="post-cta">
-        <h3>Szukasz <span class="accent">Rzeczywistej Ochrony Prywatności?</span></h3>
-        <p><strong>Mudi Ghost</strong> to hardened router VPN ze zmiennym IMEI, gotowy do użycia od pierwszego włączenia. WireGuard VPN, kill switch, randomizacja MAC. </p>
-        <a href="/cennik" class="btn">Zobacz Cennik</a>
+        <h3>Twój telefon zdradza IMEI <span class="accent">przy każdej rejestracji</span></h3>
+        <p>Mudi Ghost wyprowadza telefon z sieci komórkowej. Sieć widzi tylko router, którego IMEI zmieniasz jednym ruchem przełącznika. WireGuard VPN z kill switchem, losowy MAC i BSSID.</p>
+        <a href="/cennik" class="btn">Zobacz cennik</a>
       </div>
+
+      <p class="post-sources"><strong>Źródła:</strong> <a href="https://www.3gpp.org/dynareport/23003.htm" rel="noopener" target="_blank">3GPP TS 23.003</a> (numeracja, adresowanie i identyfikatory w sieciach komórkowych), <a href="https://pl.wikipedia.org/wiki/International_Mobile_Equipment_Identity" rel="noopener" target="_blank">Wikipedia: International Mobile Equipment Identity</a>, <a href="https://pl.wikipedia.org/wiki/International_Mobile_Subscriber_Identity" rel="noopener" target="_blank">Wikipedia: International Mobile Subscriber Identity</a>.</p>
 
       <div class="post-tags">
         <span class="tag">co to jest IMEI</span>
-        <span class="tag">zmiana IMEI</span>
-        <span class="tag">śledzenie po IMEI</span>
-        <span class="tag">operatorzy i IMEI</span>
-        <span class="tag">służby i IMEI</span>
-        <span class="tag">tożsamość cyfrowa</span>
+        <span class="tag">retencja danych</span>
+        <span class="tag">IMEI a IMSI</span>
+        <span class="tag">IMSI-catcher</span>
         <span class="tag">Mudi Ghost</span>
       </div>
 
@@ -265,14 +335,41 @@
   </article>
 </div>
 
-<footer class="site-footer">
+
+<section class="related-section">
+  <div class="content-wrap">
+    <p class="section-label">Blog</p>
+    <h2 class="section-title">Powiązane <span class="accent">Artykuły</span></h2>
+    <div class="related-grid">
+      <a href="/blog/jak-zmienic-imei" class="related-card">
+        <div class="rc-date">25 listopada 2026</div>
+        <h4>Jak zmienić IMEI w telefonie? Co działa, a co nie</h4>
+      </a>
+      <a href="/blog/jak-policja-namierza-telefon" class="related-card">
+        <div class="rc-date">16 kwietnia 2026</div>
+        <h4>Jak policja namierza Twój telefon</h4>
+      </a>
+      <a href="/blog/mudi-ghost-skuteczna-zmiana-imei" class="related-card">
+        <div class="rc-date">31 marca 2026</div>
+        <h4>Mudi Ghost: skuteczna zmiana IMEI</h4>
+      </a>
+      <a href="/blog/sledzenie-przez-wifi" class="related-card">
+        <div class="rc-date">5 maja 2026</div>
+        <h4>Śledzenie przez Wi-Fi: jak telefon zdradza lokalizację</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer" role="contentinfo">
   <div class="footer-inner">
     <div>
       <div class="footer-brand">MUDI <span class="accent">GHOST</span></div>
       <div class="footer-tagline">Advanced Privacy Firmware · Hardened Security Edition</div>
       <div class="footer-email">mudi.ghost&#64;proton.me</div>
     </div>
-    <nav class="footer-links">
+    <nav class="footer-links" aria-label="Linki w stopce">
       <a href="/">Strona Główna</a>
       <a href="/cennik">Cennik</a>
       <a href="/o-nas">O Nas</a>
@@ -288,13 +385,28 @@
 </footer>
 
 <script>
-const path=window.location.pathname;
-document.querySelectorAll('.site-nav a').forEach(a=>{if(a.getAttribute('href')===path||a.getAttribute('href')===path+'/')a.classList.add('active')});
-const toggle=document.getElementById('navToggle'),nav=document.getElementById('siteNav');
-toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.classList.toggle('open',open);toggle.setAttribute('aria-expanded',open);document.body.style.overflow=open?'hidden':''});
-nav.querySelectorAll('a').forEach(a=>{a.addEventListener('click',()=>{nav.classList.remove('open');toggle.classList.remove('open');document.body.style.overflow=''})});
+  const path = window.location.pathname;
+  document.querySelectorAll('.site-nav a').forEach(a => {
+    const href = a.getAttribute('href');
+    if (href === path || href === path + '/') a.classList.add('active');
+  });
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
 </script>
 
 </body>
 </html>
-

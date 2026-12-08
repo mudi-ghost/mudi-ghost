@@ -12,10 +12,9 @@ Język treści: polski. Cena: 375 EUR (router, konfiguracja i VPN na 12 miesięc
 - [Kontakt](https://mudighost.com/kontakt)
 
 ## Poradniki
-- [Jak zmienić IMEI w telefonie? Co działa, a co nie](https://mudighost.com/blog/jak-zmienic-imei): przegląd sposobów (aplikacje, reset, karta SIM, root, iPhone) i jedyna skuteczna metoda
-- [Co to jest IMEI i jak wpływa na anonimowość](https://mudighost.com/blog/co-to-jest-imei-anonimowosc)
+- [Jak zmienić IMEI w telefonie? Co działa, a co nie](https://mudighost.com/blog/jak-zmienic-imei): przegląd sposobów (aplikacje i IMEI spoofing, reset, karta SIM, root, iPhone) i jedyna skuteczna metoda
+- [Co to jest IMEI i co ten numer zdradza o Tobie](https://mudighost.com/blog/co-to-jest-imei-anonimowosc): budowa numeru (TAC, SNR, cyfra kontrolna, IMEISV), jak sprawdzić IMEI, różnica między IMEI a IMSI, co widzi operator
 - [Jak policja namierza telefon](https://mudighost.com/blog/jak-policja-namierza-telefon): IMSI, IMSI-catcher, lokalizacja z BTS, SS7, retencja danych
-- [IMEI spoofing: czy to działa?](https://mudighost.com/blog/imei-spoofing-czy-to-dziala): dlaczego aplikacje nie zmieniają IMEI widzianego przez sieć
 - [Skuteczna zmiana IMEI w Mudi Ghost](https://mudighost.com/blog/mudi-ghost-skuteczna-zmiana-imei)
 - [Śledzenie przez Wi-Fi](https://mudighost.com/blog/sledzenie-przez-wifi): probe requests i randomizacja MAC
 - [Czy Twój telefon jest śledzony? 7 oznak](https://mudighost.com/blog/telefon-sledzony-7-oznak-szpiegowania)

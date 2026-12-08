@@ -1,6 +1,9 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/blog/imei-spoofing-czy-to-dziala", "destination": "/blog/jak-zmienic-imei", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
