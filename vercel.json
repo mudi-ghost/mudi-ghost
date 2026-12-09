@@ -3,8 +3,8 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/blog/imei-spoofing-czy-to-dziala", "destination": "/blog/jak-zmienic-imei", "permanent": true },
-    { "source": "/grapheneos", "destination": "/bezpieczny-telefon-grapheneos", "permanent": true },
-    { "source": "/GrapheneOS", "destination": "/bezpieczny-telefon-grapheneos", "permanent": true }
+    { "source": "/bezpieczny-telefon-grapheneos", "destination": "/grapheneos", "permanent": true },
+    { "source": "/GrapheneOS", "destination": "/grapheneos", "permanent": true }
   ],
   "headers": [
     {

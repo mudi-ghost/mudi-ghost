@@ -7,7 +7,7 @@ Język treści: polski. Cena: 375 EUR (router, konfiguracja i VPN na 12 miesięc
 ## Produkt
 - [Router VPN ze zmiennym IMEI](https://mudighost.com/): funkcje, film i procedura zmiany IMEI
 - [Cennik](https://mudighost.com/cennik): cena, zawartość pakietu, wysyłka, płatności
-- [Bezpieczny telefon z GrapheneOS](https://mudighost.com/bezpieczny-telefon-grapheneos): Google Pixel z oficjalnym GrapheneOS, instalacja i konfiguracja (gotowy telefon albo telefon klienta wysłany paczkomatem InPost), obsługiwane modele i daty wsparcia, weryfikacja systemu, osobno lub w zestawie z Mudi Ghost; cena po kontakcie
+- [Bezpieczny telefon z GrapheneOS](https://mudighost.com/grapheneos): Google Pixel z oficjalnym GrapheneOS, instalacja i konfiguracja (gotowy telefon albo telefon klienta wysłany paczkomatem InPost), obsługiwane modele i daty wsparcia, weryfikacja systemu, osobno lub w zestawie z Mudi Ghost; cena po kontakcie
 - [Instrukcja obsługi](https://mudighost.com/konfiguracja-router-vpn-zmiana-imei): pierwsze uruchomienie, VPN, zmiana IMEI krok po kroku
 - [O nas](https://mudighost.com/o-nas)
 - [Kontakt](https://mudighost.com/kontakt)
