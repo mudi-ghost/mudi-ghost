@@ -50,6 +50,22 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://mudighost.com/grapheneos#film",
+    "name": "Telefon z GrapheneOS: czy służby mogą go złamać?",
+    "description": "Jak GrapheneOS na Google Pixel chroni dane przed laboratorium kryminalistycznym, narzędziami do wyciągania danych i atakami zdalnymi: port USB-C, Titan M2, BFU i AFU, automatyczny restart, PIN alarmowy, wycieki z Cellebrite. Na koniec: czego żaden telefon nie ukryje przed siecią komórkową.",
+    "thumbnailUrl": ["https://mudighost.com/video/grapheneos-film.jpg"],
+    "uploadDate": "2026-12-11T22:30:00+01:00",
+    "duration": "PT14M28S",
+    "contentUrl": "https://www.youtube.com/watch?v=2CMmqXcFf7o",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/2CMmqXcFf7o",
+    "inLanguage": "pl",
+    "publisher": { "@id": "https://mudighost.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
       { "@type": "Question", "name": "Czy instalujecie oficjalny GrapheneOS?", "acceptedAnswer": { "@type": "Answer", "text": "Tak. Instalujemy niezmienione wydanie z serwerów projektu GrapheneOS i nie budujemy własnych wersji systemu. Sprawdzisz to identyfikatorem klucza na ekranie startowym i aplikacją Auditor." } },
@@ -101,6 +117,21 @@
     .svc-body a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
     .svc-body a.btn { text-decoration: none; }
     .svc-body a:hover { opacity: 0.8; }
+    .svc-body a.btn:hover { opacity: 1; color: var(--dark); }
+    .svc-body a.btn-solid { color: var(--dark); }
+    .svc-body a.btn-solid:hover { color: var(--cyan); }
+
+    .film-frame { position: relative; border: 1px solid var(--cyan); box-shadow: 0 0 40px rgba(0,242,255,0.10); background: #000; margin: 6px 0 0; }
+    .film-player { position: relative; width: 100%; aspect-ratio: 16 / 9; display: block; padding: 0; border: 0; cursor: pointer; background: #000; overflow: hidden; }
+    .film-player img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .film-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .film-play { position: absolute; left: 25%; top: 72%; transform: translate(-50%, -50%); width: 84px; height: 84px; border-radius: 50%; background: rgba(5,10,20,0.78); border: 2px solid var(--cyan); box-shadow: 0 0 30px var(--cyan-glow); display: flex; align-items: center; justify-content: center; transition: transform var(--transition), background var(--transition); }
+    .film-play::after { content: ''; margin-left: 6px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent var(--cyan); }
+    .film-player:hover .film-play, .film-player:focus-visible .film-play { transform: translate(-50%, -50%) scale(1.08); background: rgba(5,10,20,0.92); }
+    .film-player:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+    .film-caption { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 12px 0 8px; font-family: var(--font-mono); font-size: 13px; color: var(--muted); letter-spacing: 1px; }
+    .svc-body .film-caption a { text-decoration: none; }
+    .svc-body .film-caption a:hover { text-decoration: underline; opacity: 1; }
 
     .svc-body ul { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 10px; }
     .svc-body ul li { position: relative; padding-left: 28px; font-size: 15.5px; line-height: 1.7; color: var(--text); }
@@ -158,6 +189,9 @@
       .steps li { padding: 14px 16px 14px 52px; }
       .steps li::before { left: 16px; top: 14px; }
       .models th, .models td { padding: 10px; }
+      .film-play { width: 62px; height: 62px; }
+      .film-play::after { border-width: 12px 0 12px 19px; margin-left: 5px; }
+      .film-caption { font-size: 12px; }
     }
   </style>
 </head>
@@ -205,6 +239,7 @@
       <li><a href="#jak-to-dziala">Gotowy Pixel albo instalacja na Twoim telefonie</a></li>
       <li><a href="#telefony">Na jakich telefonach działa GrapheneOS</a></li>
       <li><a href="#weryfikacja">Jak sprawdzisz, że to oficjalny GrapheneOS</a></li>
+      <li><a href="#film">Film: czy służby mogą złamać telefon z GrapheneOS?</a></li>
       <li><a href="#co-daje">Co daje GrapheneOS w porównaniu ze zwykłym Androidem</a></li>
       <li><a href="#aplikacje">Aplikacje bankowe, Google Play i płatności</a></li>
       <li><a href="#mudi-ghost">Telefon z GrapheneOS i Mudi Ghost</a></li>
@@ -275,6 +310,16 @@
       <li><strong>Aplikacja Auditor.</strong> Auditor korzysta z atestacji sprzętowej: klucz zapisany w układzie bezpieczeństwa potwierdza, że działa niezmieniony system z zablokowanym bootloaderem, i wykrywa powrót do starszej wersji. Weryfikację robi drugi telefon z Androidem, na przykład Twój dotychczasowy, albo serwis attestation.app, który wyśle e-mail, gdy telefon przestanie się poprawnie zgłaszać.</li>
     </ol>
     <p>Telefonu nie podłączamy do żadnego systemu zdalnego zarządzania. Po wysyłce nie mamy do niego dostępu, a PIN i hasła zmieniasz na własne.</p>
+
+    <h2 id="film">Film: czy służby mogą złamać <span class="accent">telefon z GrapheneOS</span>?</h2>
+    <p>Pokazujemy krok po kroku, jak GrapheneOS chroni dane, gdy telefon trafi do laboratorium kryminalistycznego: port USB-C, układ Titan M2, automatyczny restart, PIN alarmowy i to, co o GrapheneOS mówią wycieki z Cellebrite. Na koniec wyjaśniamy, czego żaden telefon nie ukryje przed siecią komórkową.</p>
+    <div class="film-frame">
+      <button type="button" class="film-player" id="filmPlayer" data-yt="2CMmqXcFf7o" aria-label="Odtwórz film: Telefon z GrapheneOS, czy służby mogą go złamać? (14 minut)">
+        <img src="/video/grapheneos-film.webp" width="1280" height="720" alt="Kadr z filmu: napis Ten telefon sprawia służbom problem i zablokowany telefon z pieczątką Brak dostępu" loading="lazy" decoding="async">
+        <span class="film-play" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p class="film-caption"><span>Film · 14 minut · ładuje się z YouTube dopiero po kliknięciu.</span><a href="https://www.youtube.com/@MudiGhost" rel="noopener" target="_blank">Kanał Mudi Ghost na YouTube</a></p>
 
     <h2 id="co-daje">Co daje GrapheneOS w porównaniu ze <span class="accent">zwykłym Androidem</span></h2>
     <p>GrapheneOS powstaje na bazie otwartego kodu Androida (AOSP), więc działa na nim większość aplikacji z Androida. Różnice dotyczą zabezpieczeń:</p>
@@ -407,6 +452,20 @@
     toggle.setAttribute('aria-expanded', open);
     document.body.style.overflow = open ? 'hidden' : '';
   });
+  const film = document.getElementById('filmPlayer');
+  if (film) {
+    film.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + film.dataset.yt + '?autoplay=1&rel=0&modestbranding=1';
+      f.title = 'Telefon z GrapheneOS: czy służby mogą go złamać? | Mudi Ghost';
+      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      const box = Object.assign(document.createElement('div'), { className: 'film-player' });
+      film.replaceWith(box);
+      box.appendChild(f);
+    }, { once: true });
+  }
   nav.querySelectorAll('a').forEach(a => {
     a.addEventListener('click', () => {
       nav.classList.remove('open');
