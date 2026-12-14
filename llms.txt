@@ -2,7 +2,7 @@
 
 > Mudi Ghost to gotowo skonfigurowany router prywatności oparty na GL.iNet GL-E750V2 (Mudi V2) z modemem LTE. Zmienia IMEI modemu jednym ruchem fizycznego przełącznika, szyfruje cały ruch przez WireGuard VPN z kill switchem oraz losuje adresy MAC i BSSID. Blog wyjaśnia, jak działa śledzenie telefonów (IMEI, IMSI, IMSI-catcher/Stingray, stacje BTS, SS7, probe requests Wi-Fi) i jak się przed nim chronić.
 
-Język treści: polski. Cena: 375 EUR (router, konfiguracja i VPN na 12 miesięcy). Kontakt: mudi.ghost@proton.me, https://t.me/mudighost. YouTube: https://www.youtube.com/@MudiGhost
+Język treści: polski. Cena: 375 EUR (router, konfiguracja i VPN na 12 miesięcy), przedłużenie VPN 75 EUR za 12 miesięcy. Płatność: najchętniej kryptowaluty, inne formy ustalane indywidualnie. Kontakt: mudi.ghost@proton.me, https://t.me/mudighost. YouTube: https://www.youtube.com/@MudiGhost
 
 ## Produkt
 - [Router VPN ze zmiennym IMEI](https://mudighost.com/): funkcje, film i procedura zmiany IMEI
