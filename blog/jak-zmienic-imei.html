@@ -20,7 +20,7 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="Mudi Ghost">
   <meta property="article:published_time" content="2026-11-25T18:00:00+01:00">
-  <meta property="article:modified_time" content="2026-12-08T12:00:00+01:00">
+  <meta property="article:modified_time" content="2026-12-20T23:00:00+01:00">
   <meta property="article:tag" content="jak zmienić IMEI">
   <meta property="article:tag" content="zmiana IMEI">
   <meta property="article:tag" content="IMEI spoofing">
@@ -45,12 +45,13 @@
     "description": "Jak zmienić IMEI? Sprawdzamy aplikacje, root, reset i nową kartę SIM. Większość sposobów nie działa. Skuteczny jest jeden: router Mudi Ghost.",
     "url": "https://mudighost.com/blog/jak-zmienic-imei",
     "datePublished": "2026-11-25",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-20",
     "inLanguage": "pl",
     "author": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/" },
     "publisher": { "@type": "Organization", "@id": "https://mudighost.com/#organization", "name": "Mudi Ghost", "url": "https://mudighost.com/", "logo": { "@type": "ImageObject", "url": "https://mudighost.com/logo-512.png", "width": 512, "height": 512 } },
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://mudighost.com/blog/jak-zmienic-imei" },
-    "about": [{ "@type": "Thing", "name": "IMEI" }, { "@type": "Product", "@id": "https://mudighost.com/#product", "name": "Mudi Ghost" }]
+    "about": [{ "@type": "Thing", "name": "IMEI" }, { "@type": "Product", "@id": "https://mudighost.com/#product", "name": "Mudi Ghost" }],
+    "video": { "@id": "https://mudighost.com/blog/jak-zmienic-imei#film" }
   }
   </script>
 
@@ -63,6 +64,23 @@
       { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mudighost.com/blog" },
       { "@type": "ListItem", "position": 3, "name": "Jak zmienić IMEI", "item": "https://mudighost.com/blog/jak-zmienic-imei" }
     ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://mudighost.com/blog/jak-zmienic-imei#film",
+    "name": "Jak zmienić IMEI? Zmiana IMEI w routerze krok po kroku",
+    "description": "Zmiana IMEI na prawdziwym routerze Mudi Ghost, krok po kroku i z licznikiem czasu rzeczywistego: przełącznik w górę, wymiana karty SIM, przełącznik w dół. Router zapisuje nowy, losowy IMEI i sam się wyłącza, a po włączeniu w innej lokalizacji operator widzi zupełnie inne urządzenie.",
+    "thumbnailUrl": ["https://mudighost.com/video/jak-zmienic-imei-film.jpg"],
+    "uploadDate": "2026-12-20T22:02:42+01:00",
+    "duration": "PT1M17S",
+    "contentUrl": "https://www.youtube.com/watch?v=PzdGu53QDEo",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/PzdGu53QDEo",
+    "inLanguage": "pl",
+    "publisher": { "@id": "https://mudighost.com/#organization" }
   }
   </script>
 
@@ -143,6 +161,23 @@
     .compare .no { color: #ff5a6a; font-weight: 600; }
     .compare .yes { color: var(--cyan); font-weight: 600; }
     .faq-q { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--white); margin: 22px 0 6px; }
+
+    /* film z YouTube ładowany dopiero po kliknięciu (jak na /grapheneos) */
+    .film-frame { position: relative; border: 1px solid var(--cyan); box-shadow: 0 0 40px rgba(0,242,255,0.10); background: #000; margin: 6px 0 0; }
+    .film-player { position: relative; width: 100%; aspect-ratio: 16 / 9; display: block; padding: 0; border: 0; cursor: pointer; background: #000; overflow: hidden; }
+    .film-player img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .film-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .film-play { position: absolute; left: 80%; top: 84%; transform: translate(-50%, -50%); width: 84px; height: 84px; border-radius: 50%; background: rgba(5,10,20,0.78); border: 2px solid var(--cyan); box-shadow: 0 0 30px var(--cyan-glow); display: flex; align-items: center; justify-content: center; transition: transform 0.2s, background 0.2s; }
+    .film-play::after { content: ''; margin-left: 6px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent var(--cyan); }
+    .film-player:hover .film-play, .film-player:focus-visible .film-play { transform: translate(-50%, -50%) scale(1.08); background: rgba(5,10,20,0.92); }
+    .film-player:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+    .post-body .film-caption { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 12px 0 8px; font-family: var(--font-mono); font-size: 13px; line-height: 1.6; color: var(--muted); letter-spacing: 1px; }
+    .post-body .film-caption a { text-decoration: none; }
+    .post-body .film-caption a:hover { text-decoration: underline; opacity: 1; }
+    @media (max-width: 768px) { .film-play { width: 56px; height: 56px; } .film-play::after { margin-left: 4px; border-width: 11px 0 11px 18px; } }
+    @media (max-width: 420px) { .film-play { width: 44px; height: 44px; } .film-play::after { margin-left: 3px; border-width: 9px 0 9px 14px; } }
+    /* linki ze spisu treści nie chowają nagłówka pod przyklejonym menu (64 px) */
+    .post-body h2 { scroll-margin-top: 80px; }
   </style>
 </head>
 <body>
@@ -179,7 +214,7 @@
 
     <div class="post-meta">
       <span>25 listopada 2026</span>
-      <span>Aktualizacja: 8 grudnia 2026</span>
+      <span>Aktualizacja: 20 grudnia 2026</span>
       <span>Czas czytania: 7 min</span>
     </div>
 
@@ -202,6 +237,7 @@
         <li><a href="#root">Sposób 3: root i narzędzia serwisowe</a></li>
         <li><a href="#iphone">Sposób 4: iPhone</a></li>
         <li><a href="#mudi-ghost">Sposób, który działa: router <span class="accent">Mudi Ghost</span></a></li>
+        <li><a href="#film">Film: zmiana IMEI na prawdziwym routerze</a></li>
         <li><a href="#porownanie">Porównanie wszystkich sposobów</a></li>
         <li><a href="#nie-tylko-imei">Sama zmiana IMEI to nie wszystko</a></li>
         <li><a href="#faq">Najczęstsze pytania</a></li>
@@ -303,6 +339,17 @@
       <div class="post-highlight">
         <p><strong>Dlaczego to działa, a aplikacje nie:</strong> nowy numer zgłasza sieci sam modem. Operator, stacje bazowe i IMSI-catcher widzą urządzenie, które pojawia się w sieci po raz pierwszy. Dodatkowo cały ruch idzie szyfrowanym tunelem WireGuard VPN z kill switchem.</p>
       </div>
+
+      <h2 id="film">Film: <span class="accent">zmiana IMEI na prawdziwym routerze</span></h2>
+
+      <p>Nagranie z prawdziwego routera <strong>Mudi Ghost</strong>, krok po kroku i z licznikiem czasu rzeczywistego: przełącznik w górę, wymiana karty SIM, przełącznik w dół. Na wyświetlaczu routera widać stary i nowy IMEI (część cyfr jest rozmyta). Router zapisuje nowy, losowy numer i sam się wyłącza. Włączasz go w innej lokalizacji, a dla operatora to zupełnie inne urządzenie.</p>
+      <div class="film-frame">
+        <button type="button" class="film-player" id="filmPlayer" data-yt="PzdGu53QDEo" aria-label="Odtwórz film: Jak zmienić IMEI? Zmiana IMEI w routerze krok po kroku (1 minuta 17 sekund)">
+          <img src="/video/jak-zmienic-imei-film.webp" width="1280" height="720" alt="Kadr z filmu: napis Zmiana IMEI krok po kroku i wyświetlacz routera ze starym i nowym numerem IMEI" loading="lazy" decoding="async">
+          <span class="film-play" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="film-caption"><span>Film · 1 min 17 s · ładuje się z YouTube dopiero po kliknięciu.</span><a href="https://www.youtube.com/@MudiGhost" rel="noopener" target="_blank">Kanał Mudi Ghost na YouTube</a></p>
 
       <h2 id="porownanie">Porównanie <span class="accent">wszystkich sposobów</span></h2>
 
@@ -442,6 +489,20 @@
     toggle.setAttribute('aria-expanded', open);
     document.body.style.overflow = open ? 'hidden' : '';
   });
+  const film = document.getElementById('filmPlayer');
+  if (film) {
+    film.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + film.dataset.yt + '?autoplay=1&rel=0&modestbranding=1';
+      f.title = 'Jak zmienić IMEI? Zmiana IMEI w routerze krok po kroku | Mudi Ghost';
+      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      const box = Object.assign(document.createElement('div'), { className: 'film-player' });
+      film.replaceWith(box);
+      box.appendChild(f);
+    }, { once: true });
+  }
   nav.querySelectorAll('a').forEach(a => {
     a.addEventListener('click', () => {
       nav.classList.remove('open');

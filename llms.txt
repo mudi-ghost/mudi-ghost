@@ -13,7 +13,7 @@ Język treści: polski. Cena: 375 EUR (router, konfiguracja i VPN na 12 miesięc
 - [Kontakt](https://mudighost.com/kontakt)
 
 ## Poradniki
-- [Jak zmienić IMEI w telefonie? Co działa, a co nie](https://mudighost.com/blog/jak-zmienic-imei): przegląd sposobów (aplikacje i IMEI spoofing, reset, karta SIM, root, iPhone) i jedyna skuteczna metoda
+- [Jak zmienić IMEI w telefonie? Co działa, a co nie](https://mudighost.com/blog/jak-zmienic-imei): przegląd sposobów (aplikacje i IMEI spoofing, reset, karta SIM, root, iPhone) i jedyna skuteczna metoda; film (1:17) „Jak zmienić IMEI? Zmiana IMEI w routerze krok po kroku” z prawdziwego routera https://www.youtube.com/watch?v=PzdGu53QDEo
 - [Co to jest IMEI i co ten numer zdradza o Tobie](https://mudighost.com/blog/co-to-jest-imei-anonimowosc): budowa numeru (TAC, SNR, cyfra kontrolna, IMEISV), jak sprawdzić IMEI, różnica między IMEI a IMSI, co widzi operator
 - [Jak policja namierza telefon](https://mudighost.com/blog/jak-policja-namierza-telefon): IMSI, IMSI-catcher, lokalizacja z BTS, SS7, retencja danych
 - [Skuteczna zmiana IMEI w Mudi Ghost](https://mudighost.com/blog/mudi-ghost-skuteczna-zmiana-imei)
